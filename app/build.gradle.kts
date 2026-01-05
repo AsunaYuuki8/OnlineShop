@@ -3,6 +3,11 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     id("com.google.gms.google-services") // Firebase plugin
+        id("com.android.application")
+        id("org.jetbrains.kotlin.android")
+        id("com.google.gms.google-services")
+
+
 }
 
 android {
@@ -47,9 +52,10 @@ android {
 }
 
 dependencies {
-    // Firebase
     implementation("com.google.firebase:firebase-database-ktx:20.3.0")
-    implementation("com.google.firebase:firebase-analytics-ktx")
+    implementation("com.google.firebase:firebase-analytics-ktx:21.5.0")
+
+
 
     // Compose
     implementation(platform(libs.androidx.compose.bom))

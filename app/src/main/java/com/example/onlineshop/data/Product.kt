@@ -1,3 +1,8 @@
 package com.example.onlineshop.data
 
--p1 { id:"p1", name:"Laptop", price:2500, description:"Gaming laptop" }
+data class Product(
+    val id: String = "",
+    val name: String = "",
+    val price: Int = 0,
+    val description: String = ""
+)
