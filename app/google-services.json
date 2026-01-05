@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549048363574",
+    "project_id": "onlineshop-b5be0",
+    "storage_bucket": "onlineshop-b5be0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549048363574:android:9adf083f5be79d08900697",
+        "android_client_info": {
+          "package_name": "com.example.onlineshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMoBpjsAZR_XdhM1TH_jkIkshsknS2FV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
